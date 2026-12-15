@@ -1,0 +1,13 @@
+# ONNX Runtime 由 install.py 根据 --cpu 参数选择 GPU 或 CPU 版本。
+# insightface 必须用 --no-deps 单独安装，避免 pip 带入 CPU 版 onnxruntime。
+# 请使用同目录的 install.py 完成安装。
+onnx==1.23.2
+opencv-python==5.0.0.93
+numpy==2.4.6
+Pillow==12.3.0
+imageio-ffmpeg
+requests
+scipy
+scikit-image
+tqdm
+gradio==6.29.1

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Models and partial downloads
+face_swap_studio/models/*
+!face_swap_studio/models/README.txt
+*.part
+
+# Runtime outputs
+dist/
+build/
+outputs/
+results/
+validation_output/
+real_video_test/
+multi_person_demo*/
+*.done.json
+*.error.json
+
+# Logs and local reports
+*.log
+RELEASE_MANIFEST.json
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

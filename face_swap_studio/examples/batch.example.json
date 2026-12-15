@@ -1,0 +1,13 @@
+[
+  {
+    "video": "D:/videos/input.mp4",
+    "analysis": "D:/results/analysis",
+    "map": "D:/results/mapping.json",
+    "output": "D:/results/output.mp4",
+    "crf": 18,
+    "preset": "medium",
+    "enhance": true,
+    "temporal_weight": 0.18,
+    "max_swap_failures": 3
+  }
+]
