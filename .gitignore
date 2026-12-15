@@ -17,6 +17,19 @@ face_swap_studio/models/*
 !face_swap_studio/models/README.txt
 *.part
 
+# Sample and local videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.flv
+*.wmv
+*.m4v
+*.mpeg
+*.mpg
+sample_videos/
+
 # Runtime outputs
 dist/
 build/
